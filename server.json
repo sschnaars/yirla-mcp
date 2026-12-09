@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.yirla/yirla",
+  "description": "AI paid media analyst: LinkedIn, Google, Meta, Reddit, TikTok and OpenAI Ads, plus competitor ads",
+  "title": "Yirla",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.yirla.com/claude/",
+  "repository": {
+    "url": "https://github.com/sschnaars/yirla-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.yirla.com/mcp"
+    }
+  ]
+}

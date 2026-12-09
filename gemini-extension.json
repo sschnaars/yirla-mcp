@@ -1,0 +1,10 @@
+{
+  "name": "yirla",
+  "version": "1.0.0",
+  "description": "AI paid media analyst. See which competitor ads are working, then ask about your own ad accounts.",
+  "mcpServers": {
+    "yirla": {
+      "httpUrl": "https://mcp.yirla.com/mcp"
+    }
+  }
+}
