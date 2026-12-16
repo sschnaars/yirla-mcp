@@ -1,5 +1,7 @@
 # Yirla MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sschnaars-yirla-mcp-f86bced6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sschnaars-yirla-mcp-f86bced6)
+
 Yirla is an AI paid media analyst. See which of your competitors' ads are working, then ask what to run next.
 
 Yirla tracks ads from over 20 million advertisers on LinkedIn, Google, and Meta. Connect your own ad accounts (LinkedIn Ads, Google and YouTube Ads, Meta, Reddit, TikTok, and OpenAI Ads, plus GA4 and HubSpot) and ask Claude, ChatGPT, Grok, or Cursor what to fix, what to pause, and where to move budget.
